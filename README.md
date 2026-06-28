@@ -6,7 +6,7 @@ In this course, I was given a project and had to implement a reinforcement learn
 
 #Scenario: a pirate and a ninja agent will have to race through a grid-based environment using reinforcement learning, each trying to reach the treasure first while learning an optimal path through trial and error. 
            
-In the project already a starter code (including environment setup), basic agent structure, and helper functions to interact with the grid-world map. I mainly modified the existing code by creating a Deep Q-learning training loop, adjusted the parameters, and checked for any vulnerabilities so that the model is secure and trained correctly. Once the training was completed, I was able to interpret the results, document the findings, and then write down how these reinforcement learning concepts are used for the agent's performance. 
+In the project already had a starter code (including environment setup), basic agent structure, and helper functions to interact with the grid-world map. I mainly modified the existing code by creating a Deep Q-learning training loop, adjusted the parameters, and checked for any vulnerabilities so that the model is secure and trained correctly. Once the training was completed, I was able to interpret the results, document the findings, and then write down how these reinforcement learning concepts are used for the agent's performance. 
 _______________________________________________________________________________________________________________________________________
 #What do computer scientists do? And why does it matter?
 
